@@ -1,32 +1,38 @@
 # BridgeLabz CG Training
 
-This repository contains my practice work, coding exercises, and assignments completed during the BridgeLabz CG Training program.
+## Day-wise Java Programs
 
-## Purpose
+### Day 1 – 18 December 2026
+- Freight Cargo Tariff Calculator
+- Calendar Date Rollover Calculator
+- Clock Angle Calculator
 
-The goal of this repository is to document my learning journey, strengthen programming fundamentals, and track my progress through hands-on practice.
+### Day 2 – 19 December 2026
+- Loan Approval Screener
+- Quadratic Equation Roots Finder
+- Room Booking Price Calculator
+- Rectangle Overlapping Checker
+- Season Temperature Mode
 
-## Repository Structure
+### Day 3 – 21 December 2026
+- Combined Access Rights Checker
+- University Score and Position Checker
+- Water Level Cost Checker
+- Change Coin
+- Train Arrival Time
+- Parcel Delivery Priority Lane Score Assigner
 
-The code and exercises are organized into folders according to the training tasks and topics.
+### Day 4 – 22 December 2026
+- Saddle Point
+- Grid Rotation
 
-## Language
-
-- Java
-
-## How to Run
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/Palak-211/BridgeLabz_CG_Training.git
-   ```
-2. Open the project in your preferred Java IDE or editor.
-3. Compile and run the required Java file.
-
-## Progress
-
-I will continue updating this repository as I complete more exercises and assignments during the training.
+### Day 5 – 23 December 2026
+- Pascal Triangle
+- Profit Best Unbroken Streak
+- Zero Correction
+- Buy and Sell Stock
+- Number Line Length
 
 ---
 
-**Learning by doing, one program at a time.**
+*This README is updated with the Java programs committed and pushed to this repository. More programs will be added day-wise as training progresses.*
