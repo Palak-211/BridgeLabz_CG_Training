@@ -39,4 +39,4 @@
 
 ---
 
-*This README is updated with the Java programs committed and pushed to this repository. More programs will be added day-wise as training progresses.*
+
