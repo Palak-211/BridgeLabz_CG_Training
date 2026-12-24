@@ -3,9 +3,10 @@
 ## Day-wise Java Programs
 
 ### Day 1 – 18 December 2026
-- Freight Cargo Tariff Calculator
-- Calendar Date Rollover Calculator
-- Clock Angle Calculator
+- Annual Personal Income Tax Progressive Slab Calculator
+- Freight Cargo Multi-Zone Distance and Hazard Tariff
+- Calendar Next-Day Date Rollover Calculator
+- Clock Angle Between Hour and Minute Hands
 
 ### Day 2 – 19 December 2026
 - Loan Approval Screener
