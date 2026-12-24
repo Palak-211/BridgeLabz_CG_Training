@@ -26,6 +26,9 @@
 ### Day 4 – 22 December 2026
 - Saddle Point
 - Grid Rotation
+- Spiral Clockwise 3x3 Warehouse Shelf Walk
+- Grid 90-Degree Clockwise Floor Plan Rotator
+- Terrain Map Saddle-Point Lookout Spotter
 
 ### Day 5 – 23 December 2026
 - Pascal Triangle
